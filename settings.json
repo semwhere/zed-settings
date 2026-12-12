@@ -1,4 +1,9 @@
 {
+  "agent_servers": {
+    "codex-acp": {
+      "type": "registry"
+    }
+  },
   "inlay_hints": {
     "enabled": true,
     "show_value_hints": true,
@@ -41,9 +46,12 @@
   "preferred_line_length": 120,
   "base_keymap": "VSCode",
   "agent": {
-    "button": false,
-    "enabled": false,
+    "button": true,
+    "enabled": true,
+    "dock": "right",
   },
+  "disable_ai": false,
+  "show_edit_predictions": false,
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
@@ -117,7 +125,6 @@
     "hide_gitignore": true,
     "sticky_scroll": true,
   },
-  "show_edit_predictions": false,
   "edit_predictions": {
     "provider": "none",
     "button": false,
