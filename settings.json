@@ -1,4 +1,6 @@
 {
+  "on_last_window_closed": "quit_app",
+  "restore_on_startup": "launchpad",
   "agent_servers": {
     "codex-acp": {
       "type": "registry"
@@ -134,6 +136,5 @@
   "hover_popover_delay": 500,
   "show_whitespaces": "boundary",
   "vertical_scroll_margin": 5,
-  "scroll_beyond_last_line": "vertical_scroll_margin",
-  "restore_on_startup": "last_workspace",
+  "scroll_beyond_last_line": "vertical_scroll_margin"
 }
